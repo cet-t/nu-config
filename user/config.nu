@@ -16,7 +16,7 @@ export-env {
     };
     
     # [os_name] user@host ~>
-    let name = (sys host).name | str snake-case
+    let name = (sys host).name | str kebab-case
     $"(ansi reset)[(ansi grey)($name)(ansi reset)] (ansi cyan)($user)(ansi reset)@(ansi darkcyan)($host)(ansi reset) (ansi cyan)($dir)(ansi reset)"
   }
 
